@@ -1,0 +1,64 @@
+https://jetlearn-curriculum.github.io/L2_Cyber-Punk-/
+
+
+# Vibe Coding Prompt — Neon Runner Cyberpunk 3D Endless Runner
+
+Build a cyberpunk-themed 3D endless runner browser game called **"Neon Runner"**. Use plain HTML, CSS, and JavaScript — no frameworks, no libraries, no build step. The game runs entirely in the browser from a single folder. The visual aesthetic should feel like a premium 3D game despite being pure web code.
+
+## 1. 3D Visual Design
+
+- Ultra-dark cyberpunk background (#0a0a0f) with neon cyan (#00f3ff) and purple (#b600ff) accents.
+- Use CSS perspective and parallax scrolling to create a convincing 3D skyline — at least 3 background layers at different speeds.
+- Scanline overlay, screen glow, and neon-bordered obstacle shapes.
+- Player rendered as a neon-outlined running figure with a motion trail.
+- Score and level displayed as a neon HUD in the top-left corner.
+
+## 2. Player Physics
+
+- Player fixed on the left side at a constant x-position.
+- Space bar or screen tap triggers a jump — upward velocity applied, gravity pulls back each frame.
+- Double jump: second Space press while airborne triggers a second jump; resets on landing.
+- Near-miss detection: if player passes within 12px of any obstacle without collision, trigger slow-mo focus + score bonus.
+
+## 3. Obstacle Types (8 total across 4 levels)
+
+- **L1 — Neon City:** Structural Blocks (tall ground obstacles) and Defence Pyramids (angled ramps).
+- **L2 — The Grid:** Rotating Cubes (spinning obstacles with rotating CSS animation) and Seeker Drones (flying at mid-height).
+- **L3 — Hyper Drive:** Laser Gates (two posts with a gap — player must time jump to pass through the gap).
+- **L4 — The Void:** Glitch Shards (obstacles that shift x-position unpredictably every 0.5 seconds).
+
+Each obstacle type is a JavaScript class or object with: size, speed multiplier, movement pattern, and CSS class controlling its visual.
+
+## 4. Level Progression
+
+- **L1 — Neon City:** Baseline speed, Structural Blocks and Defence Pyramids.
+- **L2 — The Grid:** 20% speed increase. Rotating Cubes and Seeker Drones introduced.
+- **L3 — Hyper Drive:** 40% speed increase, Laser Gates introduced, spawn interval reduced.
+- **L4 — The Void:** 60% speed increase, Glitch Shards, maximum spawn density.
+
+Level transitions triggered by score thresholds. Show a full-screen level-up flash with level name and mission intel text.
+
+## 5. Score System
+
+- Score increases continuously while the player is alive.
+- Near-miss bonus: +50 points per near miss.
+- Display current score; save best score in localStorage.
+
+## 6. Screens
+
+- **Start screen:** "NEON RUNNER" title, Mission Intel panel describing all 4 levels with obstacle names, and "ENGAGE NEURAL LINK" start button.
+- **Game Over screen:** "SYSTEM FAILURE", "MEMORY CLEARED", final score, and "RESTORE BACKUP" restart button.
+
+## 7. Near-Miss Slow-Mo
+
+When triggered:
+- Game speed halves for 1.5 seconds.
+- CSS filter: `saturate(3) blur(1px)` applied to the game canvas.
+- Score bonus awarded.
+
+## 8. Technical Requirements
+
+- Single HTML file or HTML + CSS + JS split, no build step.
+- `requestAnimationFrame` game loop at approximately 60 FPS.
+- Bounding box collision detection checked every frame.
+- Deployed via GitHub Pages for a public shareable URL.

@@ -1,0 +1,20 @@
+Learners' Practice Work:
+
+Slow-Paced
+
+Use AI to add 2 new obstacle types with different movement patterns.
+Add a power-up system with at least 2 power-ups, such as Shield and Speed Boost.
+Create 3 difficulty stages where obstacle speed gradually increases.
+Add a high-score system and test the game for bugs.
+Medium-Paced
+
+Create a dynamic difficulty system where the game becomes harder based on the player's score or survival time.
+Add 3 unique power-ups with timers and visual feedback.
+Build a combo/streak system that rewards consecutive obstacle dodges or collectibles.
+Add a new level environment with different obstacles, lighting, and visual effects.
+Fast-Paced
+
+Use vibe coding to design and implement a new game mode, such as Survival, Time Attack, or Boss Chase.
+Create AI-assisted procedural obstacle generation so that obstacle patterns change between runs.
+Add an upgrade system where collected rewards can improve player abilities.
+Polish the game into a complete experience with menus, difficulty selection, sound effects, animations, achievements, and a leaderboard.
